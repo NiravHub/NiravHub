@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hi, I'm Nirav Panwala
 
-<!--
-**NiravHub/NiravHub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student at Sarvajanik College of Engineering and Technology, 3rd. I build web applications and I'm looking for a **software internship starting [MONTH YEAR]**.
 
-Here are some ideas to get you started:
+- LinkedIn: https://www.linkedin.com/in/nirav-panwala-28b0b5307/
+- Email: panwalanirav502@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### What I've built
+
+**[CivicShield](https://github.com/NiravHub/CivicShield-Privacy-Preserving-Civic-Incident-Intelligence-Platform)**
+Privacy-preserving platform for reporting, tracking and mapping civic incidents.
+`PHP` `MySQL` `Leaflet`
+
+**[Transaction Journal](https://github.com/NiravHub/Transaction-Journal)**
+Web app for recording, organizing and tracking personal financial transactions in one place.
+`HTML` `CSS` `JavaScript`
+
+---
+
+### Tech I use
+
+Languages: PHP, JavaScript, SQL, HTML/CSS
+Databases: MySQL
+Tools: Git, GitHub, VS Code
