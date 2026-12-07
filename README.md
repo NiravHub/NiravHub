@@ -10,10 +10,6 @@ Computer engineering student at Sarvajanik College of Engineering and Technology
 ### Highlights
 
 **NASA Space Apps Challenge 2026 (Surat): Space Mission Design Game**
-- Result: 921837235_17936568891453462_3829004222040872730_n.heic.jpeg
-- [EXACT GLOBAL NOMINEE WORDING + LINK TO OFFICIAL ANNOUNCEMENT]
-- certificate_nirav_panwala_2026__n_a_s_a__space__apps__challenge.png
-- /workspaces/NiravHub/IMG-20261129-WA0000.jpg
 
 Project: **[AESTRO AI](https://github.com/NiravHub/Astro-Ai-Engine)**, a browser-based space mission design simulation with 3D rocket assembly, live flight telemetry and a team flight-readiness review. Team of 6. My part: simulation engineering and systems integration. I have made the physics at backend 
 [Live demo](https://astro-ai-engine.vercel.app/) · `React` `Three.js` `TypeScript` `Vercel`
